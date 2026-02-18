@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SwiftCart</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div>
+      <nav class="navbar">
+        <div class="nav-container">
+          <div class="logo">SwiftCart</div>
+
+          <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Products</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+
+          <div class="cart">🛒</div>
+        </div>
+      </nav>
+
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-overlay">
+      <div class="hero-content">
+        <h1>Best Collection For You</h1>
+        <p>
+          Discover the latest trends in fashion, electronics, and more.
+          Shop with confidence and style at SwiftCart.
+        </p>
+        <button onclick="scrollToProducts()">Shop Now</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE US -->
+  <section class="why">
+    <h2>Why Choose Us</h2>
+    <p class="subtitle">We provide the best shopping experience.</p>
+
+    <div class="why-grid">
+      <div class="why-card">🚚<h4>Fast Delivery</h4>
+        <p>Quick and safe delivery.</p>
+      </div>
+      <div class="why-card">🎧<h4>24/7 Support</h4>
+        <p>Always here to help.</p>
+      </div>
+      <div class="why-card">🔒<h4>Secure Payment</h4>
+        <p>Safe and encrypted.</p>
+      </div>
+      <div class="why-card">🔄<h4>Easy Returns</h4>
+        <p>30 days return policy.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section id="products" class="products">
+    <h2>Trending Now</h2>
+    <div id="loader">Loading...</div>
+    <div id="productContainer" class="product-grid"></div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-grid">
+
+      <div>
+        <h3>SwiftCart</h3>
+        <p>Your one-stop shop for fashion & electronics.</p>
+      </div>
+
+      <div>
+        <h4>Quick Links</h4>
+        <p>Home</p>
+        <p>Products</p>
+        <p>About</p>
+        <p>Contact</p>
+      </div>
+
+      <div>
+        <h4>Support</h4>
+        <p>FAQ</p>
+        <p>Shipping</p>
+        <p>Returns</p>
+      </div>
+
+      <div>
+        <h4>Subscribe</h4>
+        <div class="subscribe">
+          <input type="email" placeholder="Enter your email">
+          <button>Subscribe</button>
+        </div>
+      </div>
+
+    </div>
+
+    <p class="copy">© 2026 SwiftCart. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
+<!-- <div class="menu" onclick="toggleMenu()">☰</div> -->

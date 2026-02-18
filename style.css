@@ -1,0 +1,242 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f9fafb;
+}
+
+/* NAVBAR */
+
+.navbar {
+  background: #ffffff;
+  padding: 15px 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.nav-container {
+  width: 90%;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: #4f46e5;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  flex: 1;
+  /* Menu center করার জন্য */
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+.nav-links li a:hover {
+  color: #4f46e5;
+}
+
+.cart {
+  font-size: 20px;
+  cursor: pointer;
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+  background: url("Assets/banner-image.png") center/cover no-repeat;
+}
+
+.hero-overlay {
+  height: 100%;
+  background: rgba(0, 0, 0, 0.55);
+  display: flex;
+  align-items: center;
+}
+
+.hero-content {
+  max-width: 600px;
+  margin-left: 80px;
+  color: white;
+}
+
+.hero-content h1 {
+  font-size: 46px;
+  margin-bottom: 15px;
+}
+
+.hero-content p {
+  margin-bottom: 25px;
+  line-height: 1.6;
+}
+
+.hero-content button {
+  background: #6366f1;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Foreground image */
+.hero-image img {
+  max-width: 400px;
+  height: auto;
+  border-radius: 10px;
+}
+
+
+
+/* WHY */
+.why {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.why-grid {
+  max-width: 1100px;
+  margin: 40px auto 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.why-card {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+}
+
+/* PRODUCTS */
+.products {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.product-grid {
+  max-width: 1200px;
+  margin: 40px auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.card img {
+  height: 150px;
+  object-fit: contain;
+}
+
+.price {
+  color: green;
+  font-weight: bold;
+}
+
+/* FOOTER */
+.footer {
+  background: #111827;
+  color: white;
+  padding: 60px 20px 20px;
+}
+
+.footer-grid {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+}
+
+.subscribe {
+  display: flex;
+}
+
+.subscribe input {
+  flex: 1;
+  padding: 8px;
+}
+
+.subscribe button {
+  background: #6366f1;
+  border: none;
+  color: white;
+  padding: 8px 12px;
+}
+
+.copy {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 13px;
+}
+
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 1024px) {
+  .hero-overlay {
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    padding: 0 20px;
+  }
+
+  .hero-image img {
+    max-width: 300px;
+    margin-top: 20px;
+  }
+
+  .hero-content h1 {
+    font-size: 36px;
+  }
+
+  .hero-content p {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-content h1 {
+    font-size: 28px;
+  }
+
+  .hero-image img {
+    max-width: 200px;
+  }
+}
+
+@media(max-width:768px) {
+  .hero-content {
+    margin-left: 20px;
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+  }
+
+  .menu {
+    display: block;
+  }
+}
